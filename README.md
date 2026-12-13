@@ -1,10 +1,11 @@
+
 <div align="center">
   
   <!-- Animated Wave Banner -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Nur%20Mohammad&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35" width="100%"/>
   
   <!-- Animated Greeting -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A78BFA&center=true&vCenter=true&width=940&lines=Hey+there!+👋+I'm+Nur+Mohammad;Backend+Architect+%7C+Node.js+Specialist;Building+Scalable+%26+High-Performance+Systems;2%2B+Years+of+Crafting+Digital+Excellence" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A78BFA&center=true&vCenter=true&width=940&lines=Hey+there!+👋+I'm+Nur+Mohammad;Backend+Developer+%7C+Full-Stack+Developer;Node.js+%7C+NestJS+%7C+TypeScript;Building+Practical+Software+Solutions" alt="Typing SVG" />
   
   <br/>
   
@@ -20,6 +21,37 @@
 
 <br/>
 
+<!-- Video Introduction -->
+## 🎬 Video Introduction
+
+<div align="center">
+
+  <a href="https://youtu.be/RipsA5KisVE" target="_blank">
+    <img
+      src="https://img.youtube.com/vi/RipsA5KisVE/maxresdefault.jpg"
+      alt="Nur Mohammad - Professional Introduction"
+      width="85%"
+    />
+  </a>
+
+  <br/><br/>
+
+  <a href="https://youtu.be/RipsA5KisVE" target="_blank">
+    <img
+      src="https://img.shields.io/badge/Watch_My_Introduction-FF0000?style=for-the-badge&logo=youtube&logoColor=white"
+      alt="Watch Video Introduction"
+    />
+  </a>
+
+  <p>
+    A short introduction to my background, development experience,
+    technical skills, and approach to software engineering.
+  </p>
+
+</div>
+
+<br/>
+
 <!-- Gradient Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
@@ -27,24 +59,45 @@
 
 ```typescript
 const nurMohammad = {
-    role: "Backend Enginner",
+    role: "Backend Developer",
     location: "Dhaka, Bangladesh",
     experience: "2+ Years",
-    
+
     code: ["JavaScript", "TypeScript"],
+
     technologies: {
         backend: {
             runtime: ["Node.js"],
-            frameworks: ["Express.js", "Nest.js"],
-            databases: ["MongoDB", "Redis", "PostgreSQL, SQL"],
-            architecture: ["REST APIs", "Microservices", "WebSockets"]
+            frameworks: ["Express.js", "NestJS"],
+            databases: ["MongoDB", "PostgreSQL", "Redis"],
+            architecture: ["REST APIs", "Microservices", "WebSockets"],
+            tools: ["BullMQ", "Docker", "JWT", "OAuth2"]
         },
-        devOps: ["Docker", "Nginx", "Linux", "Git"],
+
+        frontend: {
+            frameworks: ["React", "Next.js"],
+            styling: ["Tailwind CSS"],
+            approach: "AI-assisted frontend development"
+        },
+
+        mobile: {
+            framework: ["Flutter"],
+            approach: "AI-assisted mobile app development"
+        },
+
+        devOps: ["Docker", "Nginx", "Linux", "Git"]
     },
-    
-    currentFocus: "Learning Nest.js & Microservices Architecture",
-    funFact: "I debug with console.log() and I'm not ashamed.",
-    philosophy: "Clean code is not written by following rules. It's written by professionals with a deep sense of care."
+
+    interests: [
+        "Backend Engineering",
+        "System Design",
+        "AI-Assisted Development",
+        "Exploring New Technologies"
+    ],
+
+    currentFocus: "Building backend systems and expanding my full-stack capabilities",
+
+    philosophy: "Always learning, adapting, and building practical solutions."
 };
 ```
 
@@ -83,7 +136,6 @@ const nurMohammad = {
 
 ## 🎯 What I am Up To
 
-
 <div align="center">
 
 <table>
@@ -91,34 +143,36 @@ const nurMohammad = {
     <td align="center" width="33%">
       <h3>Learning</h3>
       <p>
-        <img src="https://img.shields.io/badge/Nest.js-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="Nest.js"/><br/>
-        <img src="https://img.shields.io/badge/Microservices-FF6B6B?style=for-the-badge&logo=apache&logoColor=white" alt="Microservices"/><br/>
-        <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL"/><br/>
-        <img src="https://img.shields.io/badge/System_Design-4A90E2?style=for-the-badge&logo=webpack&logoColor=white" alt="System Design"/><br/>
-        <img src="https://img.shields.io/badge/Performance-00C853?style=for-the-badge&logo=speedtest&logoColor=white" alt="Performance"/><br/>
-        <img src="https://img.shields.io/badge/Scalability-FF6F00?style=for-the-badge&logo=scaleway&logoColor=white" alt="Scalability"/>
+        NestJS<br/>
+        Microservices<br/>
+        GraphQL<br/>
+        System Design<br/>
+        Performance Optimization<br/>
+        Scalability
       </p>
     </td>
+
     <td align="center" width="33%">
       <h3>Building</h3>
       <p>
-        <img src="https://img.shields.io/badge/Web_Backend-009688?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Web Backend"/><br/>
-        <img src="https://img.shields.io/badge/Mobile_Backend-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Mobile Backend"/><br/>
-        <img src="https://img.shields.io/badge/REST_APIs-0288D1?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/><br/>
-        <img src="https://img.shields.io/badge/Real--time_Apps-FF9800?style=for-the-badge&logo=socket.io&logoColor=white" alt="Real-time"/><br/>
-        <img src="https://img.shields.io/badge/Authentication-6A1B9A?style=for-the-badge&logo=auth0&logoColor=white" alt="Auth"/><br/>
-        <img src="https://img.shields.io/badge/Game_Logic-E91E63?style=for-the-badge&logo=unity&logoColor=white" alt="Game Logic"/>
+        Backend Applications<br/>
+        REST APIs<br/>
+        Mobile App Backends<br/>
+        Real-time Applications<br/>
+        Authentication Systems<br/>
+        Full-Stack Solutions
       </p>
     </td>
+
     <td align="center" width="33%">
       <h3>Exploring</h3>
       <p>
-        <img src="https://img.shields.io/badge/AI_Integration-FF6F00?style=for-the-badge&logo=openai&logoColor=white" alt="AI"/><br/>
-        <img src="https://img.shields.io/badge/n8n_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/><br/>
-        <img src="https://img.shields.io/badge/Cloud_Tech-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Cloud"/><br/>
-        <img src="https://img.shields.io/badge/DevOps-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="DevOps"/><br/>
-        <img src="https://img.shields.io/badge/New_Tech-9C27B0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="New Tech"/><br/>
-        <img src="https://img.shields.io/badge/Serverless-FD5750?style=for-the-badge&logo=serverless&logoColor=white" alt="Serverless"/>
+        AI Integration<br/>
+        AI-Assisted Frontend Development<br/>
+        AI-Assisted Flutter Development<br/>
+        n8n Automation<br/>
+        Cloud Technologies<br/>
+        DevOps & New Technologies
       </p>
     </td>
   </tr>
@@ -137,9 +191,9 @@ const nurMohammad = {
 <div align="center">
 
 <p>
-  Open to exciting backend opportunities and collaborations<br/>
-  Always happy to help fellow developers<br/>
-  Reach out for project discussions or tech talks.
+  Open to backend and full-stack development opportunities and collaborations.<br/>
+  Always interested in learning, exploring new technologies, and solving real-world problems.<br/>
+  Feel free to reach out for project discussions or tech talks.
 </p>
 
 <br/>
