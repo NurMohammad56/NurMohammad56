@@ -134,56 +134,6 @@ const nurMohammad = {
 <!-- Gradient Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## 🎯 What I am Up To
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>Learning</h3>
-      <p>
-        NestJS<br/>
-        Microservices<br/>
-        GraphQL<br/>
-        System Design<br/>
-        Performance Optimization<br/>
-        Scalability
-      </p>
-    </td>
-
-    <td align="center" width="33%">
-      <h3>Building</h3>
-      <p>
-        Backend Applications<br/>
-        REST APIs<br/>
-        Mobile App Backends<br/>
-        Real-time Applications<br/>
-        Authentication Systems<br/>
-        Full-Stack Solutions
-      </p>
-    </td>
-
-    <td align="center" width="33%">
-      <h3>Exploring</h3>
-      <p>
-        AI Integration<br/>
-        AI-Assisted Frontend Development<br/>
-        AI-Assisted Flutter Development<br/>
-        n8n Automation<br/>
-        Cloud Technologies<br/>
-        DevOps & New Technologies
-      </p>
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<!-- Gradient Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-
 ## 📬 Let's Connect & Collaborate
 
 <br/>
